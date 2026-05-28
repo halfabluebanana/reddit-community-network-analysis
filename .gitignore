@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+outputs/*.csv
+outputs/*.json
+outputs/*.txt
+raw_edges_*.json
+raw_nodes_*.json
+.env
